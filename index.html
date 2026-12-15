@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Driftline — a pixel-art asteroid salvage arcade game. Plays instantly in your browser." />
+    <meta name="theme-color" content="#0d0b1e" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>Driftline</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #0d0b1e; overflow: hidden; }
+      body { display: grid; place-items: center; }
+      canvas { image-rendering: pixelated; image-rendering: crisp-edges; display: block; outline: none; }
+      noscript { color: #d4d8f0; font: 16px monospace; }
+    </style>
+  </head>
+  <body>
+    <canvas id="game" width="480" height="270" tabindex="0" aria-label="Driftline game canvas"></canvas>
+    <noscript>Driftline needs JavaScript enabled.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
