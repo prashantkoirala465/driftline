@@ -3,6 +3,8 @@
 A pixel-art asteroid-salvage arcade game that runs in the browser. **14 KB gzipped, zero runtime
 dependencies, no asset files**: every sprite, sound and letter is generated in code.
 
+**Live demo:** [https://driftline-peach-zeta.vercel.app/](https://driftline-peach-zeta.vercel.app/)
+
 ![Driftline title screen](docs/screenshots/title.png)
 ![Driftline gameplay](docs/screenshots/soak-3.png)
 
